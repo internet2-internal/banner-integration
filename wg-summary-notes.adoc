@@ -46,7 +46,7 @@ Thoughts:
 *Ethos* - API has the Ethos schema, same schema for all schools.  should be possible to develop a connector that would allow for updates and a full dump for reconciliation, Ethos API can be very slow.  According to Mark, 556 interfaces into Ethos API
 
 
-Flexible schema’s make it difficult to write a deployment guide.
+*Flexible schemas* make it difficult to write a deployment guide.
 Ethos can be difficult to deploy, not many schools have Ethos set up.  If every school ran Ethos, an Ethos deployment guide would be much simpler to write then a guide for databases or BEIS.
 
 
