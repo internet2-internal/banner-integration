@@ -39,9 +39,11 @@ I noted a few milestones:
 
 Thoughts:
 
-    Databases allow for a very flexible schema.  Databases are fast, allow for updates and reconcilliation.  Every school we talked too had a different schema
-    BEIS narrows down the set of attributes, allows for real time updates, no reconciliation, again flexible schema
-    Ethos - API has the Ethos schema, same schema for all schools.  should be possible to develop a connector that would allow for updates and a full dump for reconciliation, Ethos API can be very slow.  According to Mark, 556 interfaces into Ethos API
+    *Databases* allow for a very flexible schema.  Databases are fast, allow for updates and reconcilliation.  Every school we talked too had a different schema
+    
+    *BEIS* narrows down the set of attributes, allows for real time updates, no reconciliation, again flexible schema
+    
+    *Ethos* - API has the Ethos schema, same schema for all schools.  should be possible to develop a connector that would allow for updates and a full dump for reconciliation, Ethos API can be very slow.  According to Mark, 556 interfaces into Ethos API
 
 
 Flexible schema’s make it difficult to write a deployment guide.
