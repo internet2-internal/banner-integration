@@ -75,17 +75,8 @@ It is getting late… I will continue later
 
 Matt
 
+- - -
 
-
-> On Sep 22, 2021, at 1:55 PM, Keith Hazelton <hazelton@internet2.edu> wrote:
->
-> KeithL,
->
-> I agree with your conclusion 100%.
->
-> So let's spend time Friday coming up with some specific problems in need of solution and then figure out how to chose the first to work on.
->
->              --KeithH
 > From: Keith LeValley <klevalley2@davenport.edu>
 > Sent: Wednesday, September 22, 2021 2:33 PM
 > To: Matthew Brookover <mbrookov@mines.edu>
@@ -104,39 +95,13 @@ Matt
 > If you turn the above into a decision tree then you start to see how this becomes very messy.  How do you provide a solution to govern all the possibilities?
 >
 > So maybe what would be most useful is to set some limits early on what we are trying to solve.  Then once we have a solution then we can work on dealing with other use cases beyond that.
->
+
 > On Wed, Sep 22, 2021 at 11:36 AM Matthew Brookover <mbrookov@mines.edu> wrote:
 >
 >     I will scan through the notes and get back to you.
 >
 >     Matt
->
->
->>     On Sep 22, 2021, at 9:22 AM, Keith Hazelton <hazelton@internet2.edu> wrote:
->>     CAUTION: This email originated from outside of the Colorado School of Mines organization. Do not click on links or open attachments unless you recognize the sender and know the content is safe.
 
->>     MattB, KeithL, EthanK,
-
->>     I've been reviewing notes on Banner from the Software Integration meetings and could highlight things that we might want to use in developing Banner Integration deliverables.
-
->>     Could one of you scan the Banner Integration meeting notes and highlight the same kinds of things?
-
->>     If you can think of others at Banner schools that could be invited to participate, Please share that info too.
-
->>     Then we can discuss during Friday morning's Software Integration meeting and try to end up with an agenda for a kickoff meeting.
-
->>               Regards,   --Keith
-_________________________ +
-hazelton@internet2.edu
-
-```
->     Matthew B. Brookover
->     Solutions Architect
->     Information and Technology Solutions (ITS)
->     303-273-3436 | mbrookov@mines.edu
->
->     <PastedGraphic-2.tiff>
-```
 Keith Hazelton +
 Wed 9/22/2021 2:55 PM
 
