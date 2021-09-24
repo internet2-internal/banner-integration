@@ -133,17 +133,17 @@ SIWG 24 April 2020: Getting started on a midPoint resource definition for the Ba
 
 midPoint DatabaseTable Connector (should be adequate to handle Banner Db View
 
-“This is almost entirely the original version from Sun ICF”
-Postgres JDBC Driver included in distro. Others need to be provided by deployer
-annotated example provided
-Sample table ddl and resource definition (use as template)
-Very early cut at SoM Banner midPoint resource
+*This is almost entirely the original version from Sun ICF*
 
+* Postgres JDBC Driver included in distro. Others need to be provided by deployer
+* annotated example provided
+* Sample table ddl and resource definition (use as template)
+* Very early cut at SoM Banner midPoint resource
 
-Alternative connector worth a look
-midPoint ScriptedSQL Connector
-Sample in midPoint repo
-More detail at Anydatabase (ScriptedSQL), including table ddl and resource definition
+* Alternative connector worth a look
+* midPoint ScriptedSQL Connector
+* Sample in midPoint repo
+* More detail at Anydatabase (ScriptedSQL), including table ddl and resource definition
 
 Breaking School of Mines Banner Resource definition down into work items (and assignments)
 
@@ -162,12 +162,12 @@ SIWG 29 Jan 2020:
 - - -
 SIWG 24 Jan 2020: userType schema extension in midPoint (EthanK)
 
-Core person schema https://github.com/khazelton/schema/blob/master/schema/core-person.json
-Crosswalk with midPoint, core person, and Banner
+* Core person schema https://github.com/khazelton/schema/blob/master/schema/core-person.json
+* Crosswalk with midPoint, core person, and Banner
 https://docs.google.com/spreadsheets/d/1SurcgxTpBG2DmXsliQ9nMUgof3xySn7Z4ntQ4_poNPU/edit#gid=0
  <= +
-mP does not yet support complex attributes: How do we handle these until ConnId
-To extend the list of attributes for users, mP’s UserType,  modify the core-person.xsd with a fragment of .xsd defining the new attributes as extensions to the base UserType
+* mP does not yet support complex attributes: How do we handle these until ConnId
+* To extend the list of attributes for users, mP’s UserType,  modify the core-person.xsd with a fragment of .xsd defining the new attributes as extensions to the base UserType
 
 - - -
 SIWG 10 Jan 2020: Mines: Banner - Minimal Registry Person - midPoint UserType crosswalk based on Matt’s SoR Grouper Tables
@@ -180,7 +180,7 @@ SIWG 10 Jan 2020: Mines: Banner - Minimal Registry Person - midPoint UserType cr
 
 * The database schema for what will be Grouper's subject source; This will be mapped to the midPoint user type; Already created and populated by a java routine reading from Banner views
 
-*Employee tab, Student tab, Guest tab*
+* Employee tab, Student tab, Guest tab*
 
 * Column D is the proposed full-path group name for Grouper Loader-created basis groups
 * Each employee classification code has a corresponding basis group with the code as the group name
