@@ -8,6 +8,8 @@ I did go ahead a pull up a few notes.
 CSP Banner Integration Working Group notes Round 1 +
 Banner Integration Working Group Notes Round 2
 
+- - -
+
 We produced this document: Banner Schema Cross Walk. Schema questions started on April 3rd call in CSP Banner Integration Working Group notes and continue throughout all of the meetings.
 
 We also developed a prototype BEIS connector and an Ethos connector.  Both pulled records from Banner and dumped them to Rabbit MQ.  Later on, we talked about using the REST connector super class in midPoint to connect directly to Ethos.
