@@ -77,18 +77,19 @@ Referencing a value for family name of type ‘official’ in a midPoint Resourc
 
 - - -
 SIWG 9 Sep 2020:
-We only need to Map ERPs to 4 things: Banner to LDAP, Banner to midPoint, Banner to Grouper, Banner to COmanage; or Banner to mP, mP to X
+
+* We only need to Map ERPs to 4 things: Banner to LDAP, Banner to midPoint, Banner to Grouper, Banner to COmanage; or Banner to mP, mP to X
 15 schools, 15 ERPs,
-Here’s TAP data model; attributes outside that we don’t attempt to
-The LDAP Protocol Representation of the SCHAC schema
-The TAP Banner Protocol Representation of the Banner Data Model
+* Here’s TAP data model; attributes outside that we don’t attempt to
+* The LDAP Protocol Representation of the SCHAC schema
+* The TAP Banner Protocol Representation of the Banner Data Model
 
 Tasks in progress:
 
-Map the collection of Banner attributes identified by multiple institutions to corresponding attributes in the TAP Core Person Schema, (There will not be corresponding attributes in all cases).
-Working document: Banner Schema Crosswalk
-For reference: Spreadsheet form of the TAP Core Person Schema
-Still useful:
+* Map the collection of Banner attributes identified by multiple institutions to corresponding attributes in the TAP Core Person Schema, (There will not be corresponding attributes in all cases).
+* Working document: Banner Schema Crosswalk
+* For reference: Spreadsheet form of the TAP Core Person Schema
+* Still useful:
 Core Schema / Attribute Library: Intended to be exhaustive list of attributes used in TAP
 
 - - -
