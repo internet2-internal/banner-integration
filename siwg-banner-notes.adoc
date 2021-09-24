@@ -169,6 +169,8 @@ https://docs.google.com/spreadsheets/d/1SurcgxTpBG2DmXsliQ9nMUgof3xySn7Z4ntQ4_po
 * mP does not yet support complex attributes: How do we handle these until ConnId
 * To extend the list of attributes for users, mP’s UserType,  modify the core-person.xsd with a fragment of .xsd defining the new attributes as extensions to the base UserType
 
+.
+
 - - -
 SIWG 10 Jan 2020: Mines: Banner - Minimal Registry Person - midPoint UserType crosswalk based on Matt’s SoR Grouper Tables
 
