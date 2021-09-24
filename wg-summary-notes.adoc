@@ -113,37 +113,38 @@ Matt
 >
 >
 >>     On Sep 22, 2021, at 9:22 AM, Keith Hazelton <hazelton@internet2.edu> wrote:
->>
 >>     CAUTION: This email originated from outside of the Colorado School of Mines organization. Do not click on links or open attachments unless you recognize the sender and know the content is safe.
->>
+
 >>     MattB, KeithL, EthanK,
->>
+
 >>     I've been reviewing notes on Banner from the Software Integration meetings and could highlight things that we might want to use in developing Banner Integration deliverables.
->>
+
 >>     Could one of you scan the Banner Integration meeting notes and highlight the same kinds of things?
->>
+
 >>     If you can think of others at Banner schools that could be invited to participate, Please share that info too.
->>
+
 >>     Then we can discuss during Friday morning's Software Integration meeting and try to end up with an agenda for a kickoff meeting.
->>
+
 >>               Regards,   --Keith
->>     _________________________
->>     hazelton@internet2.edu
->
+_________________________ +
+hazelton@internet2.edu
+
+```
 >     Matthew B. Brookover
 >     Solutions Architect
 >     Information and Technology Solutions (ITS)
 >     303-273-3436 | mbrookov@mines.edu
 >
 >     <PastedGraphic-2.tiff>
-
-Keith Hazelton
+```
+Keith Hazelton +
 Wed 9/22/2021 2:55 PM
 
 KeithL, I agree with your conclusion 100%. So let's spend time Friday coming up with some specific problems in need of solution and then figure out how to chose the first to work on. --KeithH
 
-Keith Hazelton
+- - -
 
+Keith Hazelton  +
 Wed 9/22/2021 10:22 AM
 
 MattB, KeithL, EthanK, I've been reviewing notes on Banner from the Software Integration meetings and could highlight things that we might want to use in developing Banner Integration deliverables. Could one of you scan the Banner Integration meeting notes
