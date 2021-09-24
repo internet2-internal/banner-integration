@@ -96,6 +96,8 @@ Matt
 >
 > So maybe what would be most useful is to set some limits early on what we are trying to solve.  Then once we have a solution then we can work on dealing with other use cases beyond that.
 
+- - -
+
 > On Wed, Sep 22, 2021 at 11:36 AM Matthew Brookover <mbrookov@mines.edu> wrote:
 >
 >     I will scan through the notes and get back to you.
