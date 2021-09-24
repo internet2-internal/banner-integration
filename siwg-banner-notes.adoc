@@ -92,6 +92,8 @@ Tasks in progress:
 * Still useful:
 Core Schema / Attribute Library: Intended to be exhaustive list of attributes used in TAP
 
+.
+
 - - -
 SIWG 31 Jul 2020: (With *Todd Blakemore, Ithaca College - Banner school*)
 
