@@ -1,4 +1,6 @@
 # banner-integration
 Banner integration including schema, ConnID connectors, examples
 
-link:x.adoc[]
+link:siwg-banner-notes.adoc[Notes on Banner Integration from the Software Integration WG]
+link:wg-summary-notes.adoc[Excerpts from Banner Integration WG Notes]
+
