@@ -11,6 +11,7 @@ MattB, KeithL, Ethan,
 SIWG 27 Aug 2021: MattB: Course rosters come  from Banner to Grouper through loader jobs and out to AD and VMs
 
 Agenda #5: Harvesting artifacts from the Banner Connector Work:
+
 * Build an agenda for a task force planning meeting
 * MattB, KeithL, Ethan,
 * Majeed: Dealt with IMS Global; Massive schema: Grade import from Sakai to PS SIS; Rosters over CSV,....
