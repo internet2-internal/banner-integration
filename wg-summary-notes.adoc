@@ -135,17 +135,14 @@ Matt
 >     303-273-3436 | mbrookov@mines.edu
 >
 >     <PastedGraphic-2.tiff>
->
-Matthew B. Brookover
-Solutions Architect
-Information and Technology Solutions (ITS)
-303-273-3436 | mbrookov@mines.edu
 
-
-Our Values: Trust | Integrity | Respect | Responsibility
 Keith Hazelton
 Wed 9/22/2021 2:55 PM
+
 KeithL, I agree with your conclusion 100%. So let's spend time Friday coming up with some specific problems in need of solution and then figure out how to chose the first to work on. --KeithH
+
 Keith Hazelton
+
 Wed 9/22/2021 10:22 AM
+
 MattB, KeithL, EthanK, I've been reviewing notes on Banner from the Software Integration meetings and could highlight things that we might want to use in developing Banner Integration deliverables. Could one of you scan the Banner Integration meeting notes
