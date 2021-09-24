@@ -31,7 +31,7 @@ SIWG 18 Aug 2021: Friday Aug 27 meeting: Banner Connector Work Plan Development
 SIWG 17 Mar 2021: MattB: User in Banner; mP provisions out to subject source; Grouper has links to Banner for role info and links to people via mP; Grouper pushes org and role info to midPoint, and then midPoint does the actual provisioning to resources appropriate to org/role info; Eventually bring in COmanage as a guest SoR.
 
 - - -
-SIWG 3 Mar 2021: CACTI: *Kevin Hickey - U Detroit Mercy joined Banner Integration WG*; Should we fold it into the mP User Group;
+SIWG 3 Mar 2021: CACTI: *Kevin Hickey - U Detroit Mercy joined Banner Integration WG*; Should we invite him into the mP User Group;
 
 - - -
 SIWG 26 Feb 2021: KeithL: BEIS messages, AMQP, async connector to mP, Banner to mP: three approaches: 1) Banner is creating Oracle triggers that create events (XML, JSON) plops them onto AMQP BEIS grabs the message, process and forward to PSP; mP can grab from the AMQP exchange; Web app, captures messages, converts to JSON, republishes; If you don’t need BEIS; go to BEP which puts native JSON messages from triggers; Ethos works sorta like this, too.
